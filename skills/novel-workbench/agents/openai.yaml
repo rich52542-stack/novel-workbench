@@ -1,0 +1,4 @@
+interface:
+  display_name: "长篇小说工作台"
+  short_description: "从构思、逐章创作到完本，持续维护作者方向、文风和小说事实"
+  default_prompt: "使用 $novel-workbench 帮我开展长篇小说创作，先识别已有材料和当前阶段。"
